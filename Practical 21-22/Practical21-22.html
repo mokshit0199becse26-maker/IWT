@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Basics for Beginners</title>
+
+    <!-- 1. EXTERNAL CSS: Links to a separate .css file (Best practice for real websites) -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 2. INTERNAL CSS: Written inside <style> tags in the <head> -->
+    <style>
+        /* Element Selector: targets all <h2> tags */
+        h2 {
+            color: #2c3e50; /* Hex Color */
+            font-size: 1.8rem; /* rem unit (relative to root font size) */
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        /* Class Selector: targets any element with class="highlight-box" */
+        .highlight-box {
+            background-color: rgb(235, 245, 251); /* RGB Color */
+            padding: 20px; /* px unit (fixed pixels) */
+            border-left: 5px solid #3498db;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ID Selector (#main-header) is styled in the external styles.css file -->
+    <header id="main-header">
+        <h1>Welcome to CSS Styling</h1>
+        <p class="subtitle">Learning Selectors, Colors, Units, and Typography</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- Section 1: Demonstrating Internal CSS & Class Selectors -->
+        <section>
+            <h2>1. Selectors & Internal CSS</h2>
+            <p>This heading above is styled using an <strong>element selector</strong> in Internal CSS.</p>
+            
+            <div class="highlight-box">
+                <p>This box uses a <strong>class selector</strong> (<code>.highlight-box</code>) defined in the internal <code>&lt;style&gt;</code> block.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Demonstrating Typography & Text Styling (styled in styles.css) -->
+        <section>
+            <h2>2. Typography & Text Styling</h2>
+            <p class="typography-demo">
+                CSS controls how text looks. You can change the font family, adjust line height for readability, transform text to uppercase, or add spacing between letters.
+            </p>
+            <p class="text-effects">
+                This text has a subtle shadow, custom decoration, and is aligned to the center.
+            </p>
+        </section>
+
+        <!-- Section 3: Demonstrating Units & Colors -->
+        <section>
+            <h2>3. Units & Colors</h2>
+            <div class="unit-box">
+                This box is <strong>50% wide</strong> (percentage unit) and uses an <strong>RGBA color</strong> with transparency.
+            </div>
+        </section>
+
+        <!-- Section 4: Demonstrating Inline CSS -->
+        <section>
+            <h2>4. Inline CSS</h2>
+            <!-- 3. INLINE CSS: Written directly inside the HTML tag's style attribute -->
+            <p style="color: crimson; font-weight: bold; background-color: #ffe6e6; padding: 10px; border-radius: 5px;">
+                This paragraph is styled using Inline CSS! It overrides external and internal styles, though it should be used sparingly.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>

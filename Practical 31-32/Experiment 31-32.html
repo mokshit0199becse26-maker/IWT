@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Pseudo Demo</title>
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  .card {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 350px;
+    position: relative;
+  }
+
+  .card::before {
+    content: "FEATURED";
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: #ff4757;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #3742fa;
+    margin-top: 8px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  li {
+    padding: 8px 0;
+    transition: color 0.2s;
+  }
+
+  li::before {
+    content: "✓ ";
+    color: #2ed573;
+    font-weight: bold;
+  }
+
+  li:hover {
+    color: #3742fa;
+  }
+
+  li:last-child {
+    font-weight: bold;
+  }
+
+  a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #3742fa;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s, transform 0.1s;
+  }
+
+  a::after {
+    content: " →";
+  }
+
+  a:hover {
+    background: #2f3542;
+  }
+
+  a:active {
+    transform: scale(0.96);
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Pro Plan</h2>
+    <ul>
+      <li>Unlimited Projects</li>
+      <li>Priority Support</li>
+      <li>Custom Domain</li>
+    </ul>
+    <a href="#">Get Started</a>
+  </div>
+
+</body>
+</html>

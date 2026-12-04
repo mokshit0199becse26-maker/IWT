@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Horizon College</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        nav {
+            background-color: #003366;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            background-color: #0055aa;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .section {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .course {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .btn {
+            background-color: #ff9900;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #e68a00;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+        }
+
+        #message {
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#apply">Apply Now</a>
+    </nav>
+
+    <div class="banner">
+        <h1>Horizon Tech College</h1>
+        <p>Start your journey in technology and business today.</p>
+        <a href="#apply" class="btn">Join Us</a>
+    </div>
+
+    <div id="about" class="section">
+        <h2>About Our College</h2>
+        <p>We offer hands-on classes, friendly teachers, and modern computer labs to help you get a great job after graduation.</p>
+    </div>
+
+    <div id="courses" class="section">
+        <h2>Our Courses</h2>
+        
+        <div class="course">
+            <h3>Computer Science</h3>
+            <p>Learn how to code, build websites, and create apps.</p>
+            <a href="#apply" class="btn">Select Course</a>
+        </div>
+
+        <div class="course">
+            <h3>Business Management</h3>
+            <p>Learn how to run a company and lead a team.</p>
+            <a href="#apply" class="btn">Select Course</a>
+        </div>
+    </div>
+
+    <div id="apply" class="section">
+        <h2>Student Application Form</h2>
+        <form onsubmit="showMessage(event)">
+            <label>Your Name:</label>
+            <input type="text" id="studentName" required>
+
+            <label>Your Email:</label>
+            <input type="email" required>
+
+            <label>Choose a Course:</label>
+            <select id="courseChoice">
+                <option>Computer Science</option>
+                <option>Business Management</option>
+            </select>
+
+            <button type="submit" class="btn">Submit Form</button>
+        </form>
+
+        <div id="message"></div>
+    </div>
+
+    <footer>
+        <p>Horizon Tech College | Email: info@horizoncollege.edu</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            
+            var name = document.getElementById("studentName").value;
+            var course = document.getElementById("courseChoice").value;
+            var msgBox = document.getElementById("message");
+            
+            msgBox.style.display = "block";
+            msgBox.innerHTML = "Thanks " + name + "! We received your form for " + course + ".";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Motion Demo</title>
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+    background: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  .card {
+    background: #1e1e24;
+    width: 300px;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeUp 0.8s ease-out;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(108, 92, 231, 0.3);
+  }
+
+  .img-box {
+    overflow: hidden;
+    border-radius: 12px;
+    height: 180px;
+  }
+
+  .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .card:hover .img-box img {
+    transform: scale(1.1) rotate(2deg);
+  }
+
+  .badge {
+    display: inline-block;
+    background: #00cec9;
+    color: #121212;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-top: 15px;
+    animation: pulse 2s infinite;
+  }
+
+  h2 {
+    margin: 10px 0;
+    font-size: 1.4rem;
+  }
+
+  p {
+    color: #a4b0be;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 0;
+    margin-top: 15px;
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.15s ease;
+  }
+
+  .btn:hover {
+    background: #5f27cd;
+    transform: scale(1.03);
+  }
+
+  .btn:active {
+    transform: scale(0.95);
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.08);
+    }
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="img-box">
+      <img src="https://picsum.photos/400/300" alt="Abstract Art">
+    </div>
+    <span class="badge">LIVE NOW</span>
+    <h2>Neon Horizons</h2>
+    <p>Explore interactive digital landscapes built with pure CSS motion.</p>
+    <button class="btn">Explore</button>
+  </div>
+
+</body>
+</html>

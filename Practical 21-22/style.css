@@ -1,0 +1,66 @@
+/* Element Selector: Sets the baseline typography and colors for the whole page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Font stack */
+    font-size: 16px; /* Base font size (1rem = 16px) */
+    line-height: 1.6; /* Space between lines of text */
+    color: #333333; /* Dark gray text is easier to read than pure black */
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* ID Selector: Targets the single unique element with id="main-header" */
+#main-header {
+    background-color: hsl(210, 29%, 24%); /* HSL Color (Hue, Saturation, Lightness) */
+    color: white; /* Named Color */
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#main-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 1.5px; /* Adds space between letters */
+}
+
+/* Class Selector */
+.subtitle {
+    font-style: italic;
+    color: #bdc3c7;
+    margin-top: 8px;
+}
+
+.container {
+    width: 80%; /* Responsive percentage width */
+    max-width: 800px; /* Stops growing past 800px on large screens */
+    margin: 20px auto; /* 'auto' centers the block horizontally */
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Typography & Text Styling Examples */
+.typography-demo {
+    font-family: Georgia, 'Times New Roman', serif; /* Serif font */
+    font-size: 1.1em; /* 'em' is relative to the parent element's font size */
+    text-align: justify;
+}
+
+.text-effects {
+    text-align: center;
+    text-transform: uppercase; /* Forces all caps */
+    text-decoration: underline wavy #e74c3c; /* Wavy red underline */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Units & Colors Example */
+.unit-box {
+    width: 50%; /* Takes up half of its parent container */
+    padding: 1.5rem;
+    background-color: rgba(46, 204, 113, 0.2); /* RGBA: Green with 20% opacity */
+    border: 2px dashed #27ae60;
+    color: #1e8449;
+}
